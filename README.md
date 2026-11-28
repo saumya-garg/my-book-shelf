@@ -2,7 +2,7 @@
 
 A personal library you can actually look at: every book is a 3D object on a wooden bookcase. Track what you've read, what you're reading now, what's next, and who recommended it.
 
-**Live demo:** _coming soon_
+**Live demo:** [my-book-shelf-swart.vercel.app](https://my-book-shelf-swart.vercel.app)
 
 ## Features
 
